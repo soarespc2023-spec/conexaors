@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Perfil - Conexão RS</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header>
+    <h2>Conexão RS</h2>
+    <button onclick="logout()">Sair</button>
+  </header>
+  <section id="meu-perfil"></section>
+  <h3>Outros usuários</h3>
+  <div id="lista-usuarios"></div>
+  <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-firestore.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/perfil.js"></script>
+</body>
+</html>

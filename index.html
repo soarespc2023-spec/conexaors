@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conexão RS - Encontros e Amizades</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💞 Conexão RS</h1>
+    <p>Conheça pessoas do Rio Grande do Sul e faça novas conexões!</p>
+    <div id="auth-forms">
+      <h2>Entrar</h2>
+      <input id="login-email" placeholder="E-mail" type="email">
+      <input id="login-pass" placeholder="Senha" type="password">
+      <button onclick="login()">Entrar</button>
+      <h3>ou Cadastre-se</h3>
+      <input id="signup-email" placeholder="E-mail" type="email">
+      <input id="signup-pass" placeholder="Senha" type="password">
+      <input id="signup-nome" placeholder="Nome" type="text">
+      <button onclick="signup()">Cadastrar</button>
+    </div>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.11.1/firebase-auth.js"></script>
+  <script src="scripts/firebase-config.js"></script>
+  <script src="scripts/auth.js"></script>
+</body>
+</html>
